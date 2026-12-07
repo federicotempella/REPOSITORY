@@ -3,6 +3,13 @@
   "documents": [
     {
       "id": "agenti-ai",
+      "tag": "Live 17 dicembre",
+      "title": "L'AI lungo il ciclo Procure to Pay: ordini di acquisto, fornitori e fatture",
+      "description": "Webinar del 17 dicembre: come l'AI automatizza ordini di acquisto, collaborazione fornitori e fatture fino alla registrazione in ERP, e cosa resta alle persone.",
+      "url": "https://www.digtechs.com/lai-lungo-il-ciclo-procure-to-pay-ordini-di-acquisto-fornitori-e-fatture/"
+    },
+    {
+      "id": "agenti-ai",
       "tag": "White paper",
       "title": "Agenti AI per il team finance",
       "description": "Come gli agenti AI alleggeriscono le attività ripetitive, come la registrazione delle fatture, e liberano il team finance per il lavoro di analisi.",

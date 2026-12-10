@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Pagina di servizio · Digital Technologies</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script src="../tracking.js"></script>
+</head>
+<body>
+<p style="font:14px system-ui;padding:24px">Pagina di servizio. Nessun contenuto.</p>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var lead = (p.get("u") || "").replace(/[^A-Za-z0-9._~-]/g, "").slice(0, 80);
+  var src  = (p.get("s") || "").replace(/[^A-Za-z0-9._~-]/g, "").slice(0, 20);
+  var ref = "";
+  try { ref = document.referrer ? new URL(document.referrer).origin : ""; } catch (e) {}
+  var sess = sessionStorage.getItem("session_id") || "session-" + Date.now();
+  sessionStorage.setItem("session_id", sess);
+  trackEvent("esca_click", lead, "esca-001", src, ref, sess);
+})();
+</script>
+</body>
+</html>

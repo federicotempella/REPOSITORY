@@ -175,7 +175,11 @@
       a.appendChild(more);
       grid.appendChild(a);
     });
-
+    // Esche: link invisibili. Nessun essere umano può vederli né cliccarli.
+    Array.prototype.forEach.call(document.querySelectorAll("a[data-esca]"), function (a) {
+      a.href = "./esca-001/?s=" + a.getAttribute("data-esca") +
+               (lead ? "&u=" + encodeURIComponent(lead) : "");
+    });
     if ((lead || cfg.trackAnonymous) && inPrimoPiano()) {
       track("hub_view", "");
     }
